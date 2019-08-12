@@ -1,1 +1,1 @@
-Welcome to the GBFlasher-Software wiki!
+Welcome, this is where i will document various features and such.
