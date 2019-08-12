@@ -9,4 +9,5 @@
 -lowspeed #Sets usb baud rate to 125000
 -highspeed #Sets usb baud rate to 375000
 -ultraspeed #Sets usb baud rate to 1500000
+-darkmode #Enables dark mode
 ```
